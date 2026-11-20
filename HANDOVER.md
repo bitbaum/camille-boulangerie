@@ -17,11 +17,12 @@ Fixed: committed as-is, pushed to `bitbaum/camille-boulangerie`.
 absent from `loki/scripts/hetzner/apps.conf`. Nothing would have told you
 it existed. Fixed: registered.
 
-**3. It carries 2 high-severity vulnerabilities.** Next 14.2.35; the fleet
-standard is 16.2.4. Handing a paying client a site with known highs is not
+**3. It carried 2 high-severity vulnerabilities.** Next 14.2.35 at the time.
+Handing a paying client a site with known highs is not
 acceptable — **upgrade before any real handover**, and treat "dependencies
 current" as part of the deliverable, not hygiene. *(Done since: the site was
-rebuilt on sitekit on 2026-08-28 and is on Next 16.2.4.)*
+rebuilt on sitekit on 2026-08-28; the Next version it runs is the one in
+`package.json` — read it there, a version written here goes stale.)*
 
 **4. The content is not the client's to receive.** This site was generated from
 a scrape of `juliette-boulangerie.ch` and pseudonymised. That is fine for a
