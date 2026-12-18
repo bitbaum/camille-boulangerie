@@ -19,11 +19,11 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
-    "@bitbaum/design-tokens": "^1.7.1",
+    "@bitbaum/design-tokens": "^1.9.1",
     "next": "16.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "sitekit": "npm:@bitbaum/sitekit@^0.7.0"
+    "sitekit": "npm:@bitbaum/sitekit@^0.13.5"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
