@@ -8,18 +8,24 @@ import { body, display } from './fonts';
 
 const chrome = siteChrome();
 
+// A shared link and a browser tab show these two and nothing else, so both
+// say what this is.
+const TITLE = `${chrome.name} — ${chrome.tagline} · fiktive Demo`;
+const DESCRIPTION =
+  'Erfundene französische Boulangerie in Zürich — Demo der OrangeCat Site Factory, keine echte Bäckerei.';
+
 export const metadata: Metadata = {
   title: {
-    default: `${chrome.name} — ${chrome.tagline} · Zürich`,
+    default: TITLE,
     template: `%s · ${chrome.name}`,
   },
-  description: 'Französische Boulangerie am Limmatquai — OrangeCat Site Factory Demo (fiktiv).',
+  description: DESCRIPTION,
   // openGraph is what LinkedIn, WhatsApp and Slack read. Without it they fall
   // back to guessing, and a demo shown to a prospect previews as a bare link.
   // noindex above is about SEARCH, which is a different question from sharing.
   openGraph: {
-    title: `${chrome.name} — ${chrome.tagline} · Zürich`,
-    description: 'Französische Boulangerie am Limmatquai — OrangeCat Site Factory Demo (fiktiv).',
+    title: TITLE,
+    description: DESCRIPTION,
     type: 'website',
     locale: 'de_CH',
   },
