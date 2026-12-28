@@ -25,7 +25,7 @@ rebuilt on sitekit on 2026-08-28; the Next version it runs is the one in
 `package.json` — read it there, a version written here goes stale.)*
 
 **4. The content is not the client's to receive.** This site was generated from
-a scrape of `juliette-boulangerie.ch` and pseudonymised. That is fine for a
+a scrape of a real bakery's public website and pseudonymised. That is fine for a
 demo, and it is *not* transferable: you would be handing someone a restyled copy
 of a competitor's copy. For a real engagement the first draft must be rewritten
 from the client's own material before it goes anywhere near a transfer.
@@ -41,8 +41,9 @@ pnpm run build ✓   4 pages, all static
 pnpm exec next start ✓  HTTP 200
 ```
 
-**The repository is portable by construction.** It depends on nothing of ours:
-no bitbaum path, no Caddy assumption, no shared package, no secret. The only
+**The repository is portable by construction.** It depends on two public
+packages of ours (`@bitbaum/sitekit` and `@bitbaum/design-tokens`, both on npm)
+and on nothing else of ours: no bitbaum path, no Caddy assumption, no secret. The only
 env var is a public URL. That is not luck — it is because deploy logic lives in
 `loki`, not in the app repo, so an app repo is an ordinary Next app.
 
