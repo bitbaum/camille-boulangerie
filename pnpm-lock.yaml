@@ -21,8 +21,8 @@ importers:
         specifier: 19.3.1
         version: 19.3.1(react@19.3.1)
       sitekit:
-        specifier: npm:@bitbaum/sitekit@^0.20.4
-        version: '@bitbaum/sitekit@0.20.5(react@19.3.1)'
+        specifier: npm:@bitbaum/sitekit@^0.21.0
+        version: '@bitbaum/sitekit@0.21.0(react@19.3.1)'
     devDependencies:
       '@tailwindcss/postcss':
         specifier: ^4
@@ -136,8 +136,8 @@ packages:
     engines: {node: '>=20'}
     hasBin: true
 
-  '@bitbaum/sitekit@0.20.5':
-    resolution: {integrity: sha512-KMvZoNTcQUgUfv9DZXt1eM5dOuB1WPS/lAsl+7hAHCUE7ZOuHp+bvZ5DTtvx5kUvGRnV9OxES1D0RZJPBkvZzg==}
+  '@bitbaum/sitekit@0.21.0':
+    resolution: {integrity: sha512-gPVzw9Aurhpgw36SnIiPsTs5eOPpyFUJ4bcLuKuA+9EXXbuEvKm6xtKzFMPR+sMy/2BLIIRuqNYyKoC9U2FhQA==}
     engines: {node: '>=20'}
     hasBin: true
     peerDependencies:
@@ -2276,7 +2276,7 @@ snapshots:
 
   '@bitbaum/design-tokens@1.9.2': {}
 
-  '@bitbaum/sitekit@0.20.5(react@19.3.1)':
+  '@bitbaum/sitekit@0.21.0(react@19.3.1)':
     dependencies:
       react: 19.3.1
       zod: 4.6.7
